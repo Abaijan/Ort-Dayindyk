@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ОРТ Дайындык</string>
+    <string name="app_name_full">Подготовка к ОРТ</string>
+
+    <!-- Auth -->
+    <string name="login">Войти</string>
+    <string name="register">Регистрация</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="name">Имя</string>
+    <string name="skip_login">Продолжить без регистрации</string>
+    <string name="no_account">Нет аккаунта? Зарегистрироваться</string>
+    <string name="has_account">Уже есть аккаунт? Войти</string>
+    <string name="logout">Выйти</string>
+
+    <!-- Home -->
+    <string name="start_test">Начать тест</string>
+    <string name="smart_test">Умный тест (ИИ)</string>
+    <string name="subject_select">Выбор предмета</string>
+    <string name="settings">Настройки теста</string>
+
+    <!-- Test -->
+    <string name="question_count">Количество вопросов</string>
+    <string name="timer">Таймер</string>
+    <string name="start">Начать</string>
+    <string name="next">Далее</string>
+    <string name="finish">Завершить</string>
+    <string name="review">Разбор ошибок</string>
+
+    <!-- Results -->
+    <string name="result_title">Результат теста</string>
+    <string name="weak_topics">Слабые темы</string>
+    <string name="recommendation">Рекомендация ИИ</string>
+    <string name="next_test">Следующий тест</string>
+    <string name="home">На главную</string>
+
+    <!-- Progress -->
+    <string name="my_progress">Мой прогресс</string>
+    <string name="topic_mastery">Освоение тем</string>
+    <string name="history">История тестов</string>
+    <string name="no_data">Пройдите первый тест, чтобы увидеть прогресс</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_subjects">Предметы</string>
+    <string name="nav_progress">Прогресс</string>
+    <string name="nav_profile">Профиль</string>
+
+    <!-- Language screen -->
+    <string name="language_title">Язык интерфейса</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_ky">Кыргызча</string>
+    <string name="lang_en">English</string>
+    <string name="language_changed">Язык изменён. Перезапустите приложение.</string>
+
+    <!-- Profile -->
+    <string name="profile_settings">Настройки</string>
+    <string name="profile_about">О приложении</string>
+    <string name="profile_language">Язык</string>
+    <string name="profile_notifications">Уведомления</string>
+    <string name="about_text">ОРТ Дайындык — приложение для подготовки к Общереспубликанскому Тестированию Кыргызской Республики.\n\nИИ-модуль анализирует ваши результаты и формирует персонализированные тесты для работы над слабыми темами.\n\nВерсия 1.0</string>
+
+    <!-- Test screen -->
+    <string name="select_answer">Выберите ответ</string>
+    <string name="time_up">Время вышло!</string>
+    <string name="exit_test_title">Выйти из теста?</string>
+    <string name="exit_test_message">Прогресс будет потерян.</string>
+    <string name="exit_btn">Выйти</string>
+    <string name="continue_btn">Продолжить</string>
+
+    <!-- Result screen -->
+    <string name="excellent">Отлично!</string>
+    <string name="good">Хорошо</string>
+    <string name="satisfactory">Удовлетворительно</string>
+    <string name="need_practice">Нужно больше практики</string>
+    <string name="correct_of">из</string>
+    <string name="ai_analysis">🤖 Анализ ИИ</string>
+    <string name="by_topics">📊 По темам</string>
+    <string name="review_mistakes">📝 Разбор ошибок</string>
+    <string name="next_smart_test">🤖 Следующий умный тест</string>
+    <string name="go_home">🏠 На главную</string>
+    <string name="weak_topics_label">⚠️ Слабые темы:</string>
+
+    <!-- Subject names -->
+    <string name="subj_math">Математика</string>
+    <string name="subj_physics">Физика</string>
+    <string name="subj_chemistry">Химия</string>
+    <string name="subj_biology">Биология</string>
+    <string name="subj_history_kg">История КР</string>
+    <string name="subj_world_history">Всемирная история</string>
+    <string name="subj_kyrgyz">Кыргызский язык</string>
+    <string name="subj_russian">Русский язык</string>
+    <string name="subj_english">Английский язык</string>
+    <string name="subj_social">Обществознание</string>
+</resources>

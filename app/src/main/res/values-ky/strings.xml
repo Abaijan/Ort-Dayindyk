@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ОРТ Даярдык</string>
+    <string name="app_name_full">ОРТга Даярдануу</string>
+
+    <!-- Auth -->
+    <string name="login">Кирүү</string>
+    <string name="register">Катталуу</string>
+    <string name="email">Email</string>
+    <string name="password">Сырсөз</string>
+    <string name="name">Аты</string>
+    <string name="skip_login">Каттоосуз уланту</string>
+    <string name="no_account">Каттоо жокпу? Катталуу</string>
+    <string name="has_account">Каттоо бар? Кирүү</string>
+    <string name="logout">Чыгуу</string>
+
+    <!-- Home -->
+    <string name="start_test">Тест баштоо</string>
+    <string name="smart_test">Акылдуу тест (ЖИ)</string>
+    <string name="subject_select">Предмет тандоо</string>
+    <string name="settings">Тест жөндөөлөрү</string>
+
+    <!-- Test -->
+    <string name="question_count">Суроолордун саны</string>
+    <string name="timer">Таймер</string>
+    <string name="start">Баштоо</string>
+    <string name="next">Кийинки</string>
+    <string name="finish">Аяктоо</string>
+    <string name="review">Каталарды карап чыгуу</string>
+
+    <!-- Results -->
+    <string name="result_title">Тест жыйынтыгы</string>
+    <string name="weak_topics">Алсыз темалар</string>
+    <string name="recommendation">ЖИ сунушу</string>
+    <string name="next_test">Кийинки тест</string>
+    <string name="home">Башкы бет</string>
+
+    <!-- Progress -->
+    <string name="my_progress">Менин өсүшүм</string>
+    <string name="topic_mastery">Темаларды өздөштүрүү</string>
+    <string name="history">Тест тарыхы</string>
+    <string name="no_data">Өсүшүңүздү көрүү үчүн биринчи тестти өтүңүз</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Башкы</string>
+    <string name="nav_subjects">Предметтер</string>
+    <string name="nav_progress">Өсүш</string>
+    <string name="nav_profile">Профиль</string>
+
+    <!-- Language screen -->
+    <string name="language_title">Интерфейс тили</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_ky">Кыргызча</string>
+    <string name="lang_en">English</string>
+    <string name="language_changed">Тил өзгөртүлдү. Колдонмону кайра иштетиңиз.</string>
+
+    <!-- Profile -->
+    <string name="profile_settings">Жөндөөлөр</string>
+    <string name="profile_about">Колдонмо жөнүндө</string>
+    <string name="profile_language">Тил</string>
+    <string name="profile_notifications">Билдирмелер</string>
+    <string name="about_text">ОРТ Даярдык — Кыргыз Республикасынын Жалпы Республикалык Тестирлөөсүнө даярдануу колдонмосу.\n\nЖасалма интеллект модулу жыйынтыктарыңызды талдап, алсыз темалар боюнча жекелештирилген тесттерди түзөт.\n\n1.0 версия</string>
+
+    <!-- Test screen -->
+    <string name="select_answer">Жооп тандаңыз</string>
+    <string name="time_up">Убакыт бүттү!</string>
+    <string name="exit_test_title">Тесттен чыгуу?</string>
+    <string name="exit_test_message">Прогресс жоголот.</string>
+    <string name="exit_btn">Чыгуу</string>
+    <string name="continue_btn">Улантуу</string>
+
+    <!-- Result screen -->
+    <string name="excellent">Мыкты!</string>
+    <string name="good">Жакшы</string>
+    <string name="satisfactory">Канааттандырарлык</string>
+    <string name="need_practice">Көбүрөөк машыгуу керек</string>
+    <string name="correct_of">туура,</string>
+    <string name="ai_analysis">🤖 ЖИ талдоосу</string>
+    <string name="by_topics">📊 Темалар боюнча</string>
+    <string name="review_mistakes">📝 Каталарды карап чыгуу</string>
+    <string name="next_smart_test">🤖 Кийинки акылдуу тест</string>
+    <string name="go_home">🏠 Башкы бетке</string>
+    <string name="weak_topics_label">⚠️ Алсыз темалар:</string>
+
+    <!-- Subject names -->
+    <string name="subj_math">Математика</string>
+    <string name="subj_physics">Физика</string>
+    <string name="subj_chemistry">Химия</string>
+    <string name="subj_biology">Биология</string>
+    <string name="subj_history_kg">КР тарыхы</string>
+    <string name="subj_world_history">Дүйнө тарыхы</string>
+    <string name="subj_kyrgyz">Кыргыз тили</string>
+    <string name="subj_russian">Орус тили</string>
+    <string name="subj_english">Англис тили</string>
+    <string name="subj_social">Коомтаануу</string>
+</resources>

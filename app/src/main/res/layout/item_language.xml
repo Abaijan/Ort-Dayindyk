@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardLang"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="3dp"
+    app:cardBackgroundColor="@color/bg_surface"
+    android:layout_marginBottom="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="18dp"
+        android:background="?attr/selectableItemBackground">
+
+        <!-- Flag emoji -->
+        <TextView
+            android:id="@+id/tvFlag"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:text="🇷🇺"
+            android:textSize="30sp"
+            android:gravity="center"/>
+
+        <!-- Name + subtitle -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="16dp">
+
+            <TextView
+                android:id="@+id/tvLangName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Русский"
+                android:textSize="17sp"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/text_primary"/>
+
+            <TextView
+                android:id="@+id/tvLangSub"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Russian"
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:layout_marginTop="2dp"/>
+
+        </LinearLayout>
+
+        <!-- Checkmark for selected language -->
+        <TextView
+            android:id="@+id/viewCheckmark"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:text="✓"
+            android:textSize="18sp"
+            android:textColor="@color/primary"
+            android:fontFamily="sans-serif-bold"
+            android:gravity="center"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_page">
+
+    <!-- Top bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/primary"
+        android:paddingStart="16dp" android:paddingEnd="16dp"
+        android:paddingTop="12dp"  android:paddingBottom="12dp"
+        android:elevation="4dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:id="@+id/tvProgress"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="1 / 20"
+                android:textSize="16sp" android:fontFamily="sans-serif-medium"
+                android:textColor="@android:color/white"/>
+
+            <LinearLayout
+                android:id="@+id/layoutTimer"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:background="@drawable/bg_timer"
+                android:paddingStart="10dp" android:paddingEnd="10dp"
+                android:paddingTop="4dp"   android:paddingBottom="4dp"
+                android:visibility="gone">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="⏱ " android:textSize="14sp"/>
+                <TextView android:id="@+id/tvTimer"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="01:00" android:textSize="15sp"
+                    android:fontFamily="sans-serif-medium" android:textColor="@android:color/white"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+            android:layout_width="match_parent" android:layout_height="6dp"
+            android:max="20" android:progress="1"
+            android:progressTint="@android:color/white"
+            android:progressBackgroundTint="#44FFFFFF"/>
+    </LinearLayout>
+
+    <!-- Тип вопроса — метка -->
+    <TextView
+        android:id="@+id/tvQuestionType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Один правильный ответ"
+        android:textSize="12sp"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:paddingTop="6dp" android:paddingBottom="6dp"/>
+
+    <!-- Прокрутка с вопросом и ответами -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Карточка вопроса -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="16dp" app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/bg_surface"
+                android:layout_marginBottom="16dp">
+                <TextView
+                    android:id="@+id/tvQuestion"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:padding="20dp"
+                    android:text="Вопрос..."
+                    android:textSize="17sp" android:lineSpacingMultiplier="1.4"
+                    android:textColor="@color/text_primary"/>
+            </androidx.cardview.widget.CardView>
+
+            <!-- ═══ БЛОК 1: TYPE_SINGLE (RadioButton-стиль через кнопки) ═══ -->
+            <LinearLayout
+                android:id="@+id/layoutSingle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <Button android:id="@+id/btnA"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="56dp" android:text="A) ..."
+                    android:textSize="15sp" android:textAllCaps="false"
+                    android:textAlignment="textStart" android:gravity="start|center_vertical"
+                    android:paddingStart="16dp" android:paddingEnd="16dp"
+                    android:paddingTop="12dp"   android:paddingBottom="12dp"
+                    android:layout_marginBottom="10dp"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    app:strokeColor="@color/divider"
+                    android:textColor="@color/text_primary"
+                    android:backgroundTint="@color/bg_surface"/>
+
+                <Button android:id="@+id/btnB"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="56dp" android:text="B) ..."
+                    android:textSize="15sp" android:textAllCaps="false"
+                    android:textAlignment="textStart" android:gravity="start|center_vertical"
+                    android:paddingStart="16dp" android:paddingEnd="16dp"
+                    android:paddingTop="12dp"   android:paddingBottom="12dp"
+                    android:layout_marginBottom="10dp"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    app:strokeColor="@color/divider"
+                    android:textColor="@color/text_primary"
+                    android:backgroundTint="@color/bg_surface"/>
+
+                <Button android:id="@+id/btnC"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="56dp" android:text="C) ..."
+                    android:textSize="15sp" android:textAllCaps="false"
+                    android:textAlignment="textStart" android:gravity="start|center_vertical"
+                    android:paddingStart="16dp" android:paddingEnd="16dp"
+                    android:paddingTop="12dp"   android:paddingBottom="12dp"
+                    android:layout_marginBottom="10dp"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    app:strokeColor="@color/divider"
+                    android:textColor="@color/text_primary"
+                    android:backgroundTint="@color/bg_surface"/>
+
+                <Button android:id="@+id/btnD"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="56dp" android:text="D) ..."
+                    android:textSize="15sp" android:textAllCaps="false"
+                    android:textAlignment="textStart" android:gravity="start|center_vertical"
+                    android:paddingStart="16dp" android:paddingEnd="16dp"
+                    android:paddingTop="12dp"   android:paddingBottom="12dp"
+                    android:layout_marginBottom="4dp"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    app:strokeColor="@color/divider"
+                    android:textColor="@color/text_primary"
+                    android:backgroundTint="@color/bg_surface"/>
+
+            </LinearLayout>
+
+            <!-- ═══ БЛОК 2: TYPE_MULTIPLE (CheckBox) ═══ -->
+            <LinearLayout
+                android:id="@+id/layoutMultiple"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <!-- Подсказка -->
+                <TextView
+                    android:id="@+id/tvMultiHint"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Выберите все правильные варианты"
+                    android:textSize="13sp"
+                    android:textColor="@color/text_secondary"
+                    android:layout_marginBottom="10dp"/>
+
+                <CheckBox android:id="@+id/cbA"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="A) ..."
+                    android:textSize="15sp" android:textColor="@color/text_primary"
+                    android:paddingStart="12dp" android:paddingTop="12dp"
+                    android:paddingBottom="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:background="@drawable/bg_checkbox_item"/>
+
+                <CheckBox android:id="@+id/cbB"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="B) ..."
+                    android:textSize="15sp" android:textColor="@color/text_primary"
+                    android:paddingStart="12dp" android:paddingTop="12dp"
+                    android:paddingBottom="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:background="@drawable/bg_checkbox_item"/>
+
+                <CheckBox android:id="@+id/cbC"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="C) ..."
+                    android:textSize="15sp" android:textColor="@color/text_primary"
+                    android:paddingStart="12dp" android:paddingTop="12dp"
+                    android:paddingBottom="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:background="@drawable/bg_checkbox_item"/>
+
+                <CheckBox android:id="@+id/cbD"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="D) ..."
+                    android:textSize="15sp" android:textColor="@color/text_primary"
+                    android:paddingStart="12dp" android:paddingTop="12dp"
+                    android:paddingBottom="12dp"
+                    android:layout_marginBottom="4dp"
+                    android:background="@drawable/bg_checkbox_item"/>
+
+            </LinearLayout>
+
+            <!-- ═══ БЛОК 3: TYPE_INPUT (EditText) ═══ -->
+            <LinearLayout
+                android:id="@+id/layoutInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Введите ответ"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_marginBottom="12dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etAnswer"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:imeOptions="actionDone"
+                        android:textSize="16sp"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <Button
+                    android:id="@+id/btnCheckInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="Проверить"
+                    android:textSize="15sp"
+                    android:textAllCaps="false"
+                    android:layout_marginBottom="8dp"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    app:strokeColor="@color/primary"
+                    android:textColor="@color/primary"/>
+
+            </LinearLayout>
+
+            <!-- Кнопка Далее / Подтвердить -->
+            <Button
+                android:id="@+id/btnNext"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Далее →"
+                android:textSize="16sp"
+                android:textAllCaps="false"
+                android:layout_marginTop="8dp"
+                android:visibility="gone"
+                style="@style/Widget.MaterialComponents.Button"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
+

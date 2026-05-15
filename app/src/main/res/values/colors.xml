@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#42A5F5</color>
+    <color name="accent">#FF6F00</color>
+    <color name="accent_blue">#1976D2</color>
+
+    <!-- Status -->
+    <color name="correct_green">#2E7D32</color>
+    <color name="wrong_red">#C62828</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_page">#F5F7FA</color>
+    <color name="card_bg">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Button states -->
+    <color name="btn_answer_default">#FFFFFF</color>
+    <color name="btn_answer_selected">#E3F2FD</color>
+
+    <!-- Dividers -->
+    <color name="divider">#E5E7EB</color>
+
+    <!-- Subject card colors -->
+    <color name="math_color">#1565C0</color>
+    <color name="physics_color">#6A1B9A</color>
+    <color name="chemistry_color">#00695C</color>
+    <color name="biology_color">#2E7D32</color>
+    <color name="history_color">#BF360C</color>
+    <color name="lang_color">#1565C0</color>
+</resources>
